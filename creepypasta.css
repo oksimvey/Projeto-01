@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transform: translate(0px, 50px);
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: red;
+    font-size: 40px;
+    font-family: nosifer;
+}
+
+ol {
+    color: white;
+    font-size: 40px;
+    justify-content: center;
+}
+
+a {
+    font-size: 50px;
+    color: white;
+    transition: color 0.3s ease, font-size 0.3s ease;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    font-size: 55px;
+}
+
+a:active {
+    font-size: 60px;
+}
+
+ul {
+    color: white;
+    font-size: 30px;
+}
+
+table {
+    
+    transform: translate(175px, 0px);
+    color : white;
+    font-size: 30px;
+}

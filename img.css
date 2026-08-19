@@ -1,0 +1,45 @@
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color : red;
+    font-size: 75px;
+}
+
+.image {
+    position: relative;
+    transform: translate(0px, -125px);
+    width: 800px;
+    height: 750px;
+}
+
+.image img {
+    position: absolute;
+    width: 800px;
+    height: 750px;
+    transition: opacity 0.5s ease;
+}
+
+.normal {
+    opacity: 1;
+}
+
+.hover {
+    opacity: 0;
+}
+
+.image:hover .normal {
+    opacity: 0;
+}
+
+.image:hover .hover {
+    opacity: 1;
+}

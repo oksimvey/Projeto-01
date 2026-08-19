@@ -1,0 +1,41 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(46, 12, 102);
+    color: aliceblue;
+    transform: translate(0px, 250px)
+
+}
+
+h1 {
+
+    font-size: 40px;
+
+    border: 0px;
+
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+
+
+h1:hover {
+    color: rgb(255, 0, 0);
+    font-size: 40px;
+
+}
+a{
+    font-size:30px;
+    color : white;
+    transition: color 0.3s ease, font-size 0.3s ease;
+    text-decoration: none;
+}
+
+a:hover {
+    font-size:35px;
+    color:yellow;
+
+}
+
+a:active {
+    font-size : 40px;
+    color:red;
+}
