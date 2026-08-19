@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
 </head>
 
 <body background="./imagens/images.jpg">
@@ -13,11 +17,70 @@
 
     <Center>
 
-        <audio controls>
+        <div id="formula" style="background-color: white;"></div>
 
-            <source src="Deftones –  Risk (Official Visualizer)(MP3_160K).mp3" type="audio/mpeg">
-        </audio>
-        
+        <style>
+
+            
+            
+            #formula {
+                border: 10px solid white;
+                font-size: 40px;
+            }
+        </style>
+
+        <script>
+            katex.render(
+                "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+                document.getElementById("formula")
+            );
+        </script>
+
+        <div class="container" style="background-color: white;">
+
+            <h1>Formulario</h1>
+            <form action="#" method="post">
+
+                Digite a sua idade
+                <input type="number" name="nome" size="30" max="120" min="0" required>
+                <p></p>
+
+                Digite a sua data de nascimento
+                <input type="date" name="data" size="30">
+
+                <p></p>
+
+
+
+                <p></p>
+
+                Você possui algum desses transtornos mentais?
+                <p></p>
+                Depressão
+                <input type="checkbox" name="transtornos[]" value="loucura">
+                <p></p>
+                Ansiedade
+                <input type="checkbox" name="transtornos[]" value="loucura">
+                <p></p>
+                TDAH
+                <input type="checkbox" name="transtornos[]" value="loucura">
+                <p></p>
+                Borderline
+                <input type="checkbox" name="transtornos[]" value="loucura">
+                <p></p>
+                Bipolaridade
+                <input type="checkbox" name="transtornos[]" value="loucura">
+
+                <p></p>
+
+                <input type="submit">
+
+
+
+            </form>
+        </div>
+
+
         <style>
             table {
                 color: white;
@@ -62,6 +125,13 @@
             </tr>
 
         </table>
+
+        <audio controls>
+
+            <source src="Deftones –  Risk (Official Visualizer)(MP3_160K).mp3" type="audio/mpeg">
+
+        </audio>
+
     </Center>
 </body>
 
